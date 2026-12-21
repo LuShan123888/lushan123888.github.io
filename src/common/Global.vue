@@ -72,6 +72,8 @@ const tab = {
           title: "Resume",
           describe: "基于 Vue 构建的在线个人简历站点",
           img: "/static/images/resume.jpg",
+          contain: true,
+          bg: "#F8FAFC",
           link: "https://resume.lushan.tech",
           github: null,
         },

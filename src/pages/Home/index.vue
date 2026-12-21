@@ -39,7 +39,7 @@
         <v-tabs-items v-model="tab.index">
           <v-tab-item
               v-for="(item, index) in tab.data"
-              :key="item"
+              :key="index"
               :style="{overflow: 'scroll', height: isMobile ? '80vh' : '90vh'}"
               :value="'tab-' + index">
             <v-row
@@ -47,37 +47,40 @@
                 justify="center"
                 style="padding-bottom: 100px">
               <v-col
-                  v-for="(item, index) in item.cards"
-                  :key="index"
-                  :cols="isMobile ? 10 : 5">
+                  v-for="(card, cardIdx) in item.cards"
+                  :key="cardIdx"
+                  :cols="isMobile ? 11 : 5">
                 <v-hover v-slot="{ hover }">
                   <v-card
-                      :class="[`elevation-${hover ? 24 : 6}`, $vuetify.breakpoint.mobile ? 'mx-0' : 'mx-7']"
-                      class="my-2 transition-swing">
+                      :class="[`elevation-${hover ? 20 : 6}`, $vuetify.breakpoint.mobile ? 'mx-0' : 'mx-6']"
+                      class="my-2 rounded-lg overflow-hidden transition-swing">
                     <v-img
-                        :src="item.img"
-                        :style="{
-                        height: $vuetify.breakpoint.mobile ? '200px' : '300px',
-                      }"
-                        style="border-bottom: solid #1976d2"/>
-                    <v-card-title v-text="item.title"/>
-                    <v-card-subtitle style="text-indent:2em}" v-text="item.describe"/>
-                    <v-card-actions class="pb-5">
+                        :src="card.img"
+                        :aspect-ratio="16 / 10"
+                        :contain="card.contain === true"
+                        :style="{ backgroundColor: card.bg || '#0B1120', borderBottom: '2px solid rgba(25, 118, 210, 0.45)' }"/>
+                    <v-card-title class="font-weight-bold pb-2" v-text="card.title"/>
+                    <v-card-subtitle class="pb-3" style="line-height: 1.6; min-height: 68px;" v-text="card.describe"/>
+                    <v-card-actions class="px-4 pb-5 pt-0">
                       <v-btn
-                          :disabled="item.link == null"
-                          :href="item.link"
+                          :disabled="card.link == null"
+                          :href="card.link"
+                          class="rounded-lg"
                           color="primary"
+                          depressed
                           target="_blank">
                         <span class="mr-1" v-text="'预览效果'"/>
-                        <v-icon>mdi-monitor-cellphone</v-icon>
+                        <v-icon small>mdi-monitor-cellphone</v-icon>
                       </v-btn>
                       <v-btn
-                          :disabled="item.github == null"
-                          :href="item.github"
+                          :disabled="card.github == null"
+                          :href="card.github"
+                          class="rounded-lg"
                           color="primary"
+                          outlined
                           target="_blank">
                         <span class="mr-1" v-text="'查看源码'"/>
-                        <v-icon>mdi-code-braces</v-icon>
+                        <v-icon small>mdi-code-braces</v-icon>
                       </v-btn>
                     </v-card-actions>
                   </v-card>
