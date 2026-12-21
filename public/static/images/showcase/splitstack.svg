@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" fill="none">
+  <defs>
+    <linearGradient id="wallpaperDark" x1="0" y1="0" x2="1200" y2="660" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A1022"/>
+      <stop offset="35%" stop-color="#141C3A"/>
+      <stop offset="70%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#090D18"/>
+    </linearGradient>
+    <radialGradient id="aura1" cx="25%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aura2" cx="82%" cy="76%" r="46%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aura3" cx="55%" cy="12%" r="35%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glassSurface" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="hudGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <clipPath id="screenClip">
+      <rect x="28" y="24" width="1144" height="612" rx="22"/>
+    </clipPath>
+    <filter id="winShadow" x="-10%" y="-10%" width="125%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+    <filter id="hudShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="24" stdDeviation="28" flood-color="#000000" flood-opacity="0.68"/>
+    </filter>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="24" y="20" width="1152" height="620" rx="26" fill="#050814" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
+
+  <g clip-path="url(#screenClip)">
+    <!-- Wallpaper -->
+    <rect x="28" y="24" width="1144" height="612" fill="url(#wallpaperDark)"/>
+    <rect x="28" y="24" width="1144" height="612" fill="url(#aura1)"/>
+    <rect x="28" y="24" width="1144" height="612" fill="url(#aura2)"/>
+    <rect x="28" y="24" width="1144" height="612" fill="url(#aura3)"/>
+
+    <!-- macOS Menu Bar -->
+    <rect x="28" y="24" width="1144" height="32" fill="#0B1120" fill-opacity="0.72"/>
+    <line x1="28" y1="56" x2="1172" y2="56" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+    <text x="52" y="44" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, sans-serif" font-size="12.5" font-weight="600">SplitStack</text>
+    <text x="134" y="44" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, sans-serif" font-size="12">File   Edit   Window   Help</text>
+    <!-- Menu Bar Right Status Pill -->
+    <rect x="916" y="30" width="236" height="20" rx="10" fill="#FFFFFF" fill-opacity="0.09"/>
+    <circle cx="930" cy="40" r="3.5" fill="#34D399"/>
+    <text x="942" y="44" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="500">L 3 | R 2 · 67/33 · Pan 120Hz</text>
+
+    <!-- LEFT STACK (Dominant 67%, x=44..790) -->
+    <!-- Depth hint layers behind Left Stack -->
+    <rect x="52" y="64" width="730" height="538" rx="16" fill="#1E293B" fill-opacity="0.38" stroke="#60A5FA" stroke-opacity="0.16"/>
+    <g filter="url(#winShadow)">
+      <rect x="44" y="72" width="746" height="546" rx="16" fill="url(#glassSurface)" stroke="#60A5FA" stroke-opacity="0.45" stroke-width="1.5"/>
+      <!-- Window Title Bar -->
+      <rect x="44" y="72" width="746" height="40" rx="16" fill="#FFFFFF" fill-opacity="0.04"/>
+      <circle cx="66" cy="92" r="5.5" fill="#FF5F57"/>
+      <circle cx="84" cy="92" r="5.5" fill="#FEBC2E"/>
+      <circle cx="102" cy="92" r="5.5" fill="#28C840"/>
+      <text x="128" y="96" fill="#E2E8F0" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, sans-serif" font-size="12.5" font-weight="600">Xcode — DualStackEngine.swift</text>
+      <rect x="656" y="81" width="118" height="22" rx="11" fill="#3B82F6" fill-opacity="0.22" stroke="#60A5FA" stroke-opacity="0.45"/>
+      <text x="670" y="96" fill="#93C5FD" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, sans-serif" font-size="11" font-weight="600">LEFT STACK · 67%</text>
+
+      <!-- Left Sidebar Mock -->
+      <rect x="45" y="112" width="166" height="505" fill="#0B1120" fill-opacity="0.45"/>
+      <line x1="211" y1="112" x2="211" y2="617" stroke="#FFFFFF" stroke-opacity="0.07"/>
+      <rect x="62" y="132" width="128" height="26" rx="7" fill="#3B82F6" fill-opacity="0.20"/>
+      <text x="74" y="149" fill="#93C5FD" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">DualStackEngine.swift</text>
+      <text x="74" y="178" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">RibbonOverlay.swift</text>
+      <text x="74" y="204" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">EventInterceptor.swift</text>
+      <text x="74" y="230" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">SkyLightBridge.swift</text>
+      <text x="74" y="256" fill="#64748B" font-family="ui-monospace, SFMono-Regular, monospace" font-size="11">SwitcherHUDView.swift</text>
+
+      <!-- Code Lines Mock -->
+      <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+        <text x="234" y="148" fill="#C084FC">public func</text><text x="322" y="148" fill="#60A5FA">computeLayout</text><text x="424" y="148" fill="#94A3B8">(for key: SpaceKey) -&gt; ComputedLayout {</text>
+        <text x="252" y="176" fill="#64748B">// Pan Mode: both columns keep identical dominant width</text>
+        <text x="252" y="202" fill="#64748B">// Switching focus translates at locked 120fps with zero reflow</text>
+        <text x="252" y="232" fill="#C084FC">let</text><text x="282" y="232" fill="#E2E8F0">paneWidth =</text><text x="372" y="232" fill="#34D399">round</text><text x="410" y="232" fill="#94A3B8">(usableWidth * dominantRatio)</text>
+        <text x="252" y="260" fill="#C084FC">let</text><text x="282" y="260" fill="#E2E8F0">ribbonImg = bridge.</text><text x="424" y="260" fill="#60A5FA">captureWindowList</text><text x="550" y="260" fill="#94A3B8">([leftTop, rightTop])</text>
+        <text x="252" y="288" fill="#E2E8F0">spring.damping =</text><text x="374" y="288" fill="#FBBF24">2.0</text><text x="404" y="288" fill="#94A3B8">* omega</text><text x="470" y="288" fill="#64748B">// critically damped</text>
+      </g>
+    </g>
+
+    <!-- CENTER DIVIDER PILL -->
+    <rect x="798" y="294" width="6" height="96" rx="3" fill="#FFFFFF" fill-opacity="0.72"/>
+    <rect x="794" y="290" width="14" height="104" rx="7" fill="#FFFFFF" fill-opacity="0.10" stroke="#FFFFFF" stroke-opacity="0.22"/>
+
+    <!-- RIGHT STACK (Peeking 33% on screen, full 67% width extending off-screen right!) -->
+    <g filter="url(#winShadow)">
+      <rect x="812" y="72" width="746" height="546" rx="16" fill="#111827" fill-opacity="0.90" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.2"/>
+      <rect x="812" y="72" width="746" height="40" rx="16" fill="#FFFFFF" fill-opacity="0.03"/>
+      <circle cx="834" cy="92" r="5.5" fill="#475569"/>
+      <circle cx="852" cy="92" r="5.5" fill="#475569"/>
+      <circle cx="870" cy="92" r="5.5" fill="#475569"/>
+      <text x="894" y="96" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, sans-serif" font-size="12.5" font-weight="600">Safari — Documentation</text>
+      <!-- Peeking Content Skeleton -->
+      <rect x="836" y="134" width="290" height="22" rx="6" fill="#FFFFFF" fill-opacity="0.10"/>
+      <rect x="836" y="170" width="320" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.06"/>
+      <rect x="836" y="192" width="260" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.06"/>
+      <rect x="836" y="226" width="310" height="140" rx="12" fill="#3B82F6" fill-opacity="0.10" stroke="#60A5FA" stroke-opacity="0.18"/>
+      <rect x="836" y="384" width="280" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.06"/>
+      <rect x="836" y="406" width="310" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.06"/>
+      <rect x="836" y="428" width="220" height="12" rx="6" fill="#FFFFFF" fill-opacity="0.06"/>
+      <!-- Right Off-screen Pan Indicator Pill -->
+      <rect x="974" y="564" width="176" height="32" rx="16" fill="#0F172A" fill-opacity="0.88" stroke="#818CF8" stroke-opacity="0.5"/>
+      <text x="992" y="584" fill="#C4B5FD" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, sans-serif" font-size="11.5" font-weight="600">Pan Off-Screen · Hover →</text>
+    </g>
+
+    <!-- FLOATING LIQUID GLASS CMD+TAB TWO-COLUMN HUD -->
+    <g filter="url(#hudShadow)">
+      <rect x="292" y="256" width="616" height="332" rx="24" fill="url(#hudGlass)" stroke="#FFFFFF" stroke-opacity="0.24" stroke-width="1.5"/>
+      <!-- Specular top rim -->
+      <line x1="322" y1="257" x2="878" y2="257" stroke="#FFFFFF" stroke-opacity="0.40" stroke-width="1"/>
+
+      <!-- Left HUD Column Header -->
+      <circle cx="322" cy="284" r="4" fill="#60A5FA"/>
+      <text x="334" y="288" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, sans-serif" font-size="12.5" font-weight="600">Left Stack</text>
+      <rect x="404" y="275" width="22" height="18" rx="9" fill="#FFFFFF" fill-opacity="0.12"/>
+      <text x="411.5" y="288" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="11" font-weight="600">3</text>
+      <text x="556" y="288" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">67%</text>
+
+      <!-- Left Card 1 (Active Top) -->
+      <rect x="314" y="304" width="272" height="96" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <rect x="324" y="314" width="112" height="60" rx="8" fill="#1E3A8A" fill-opacity="0.55" stroke="#60A5FA" stroke-opacity="0.35"/>
+      <rect x="332" y="322" width="48" height="14" rx="7" fill="#000000" fill-opacity="0.55"/>
+      <text x="340" y="332" fill="#FFFFFF" font-family="-apple-system, sans-serif" font-size="8.5" font-weight="600">VISIBLE</text>
+      <text x="448" y="336" fill="#F8FAFC" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">Xcode</text>
+      <text x="448" y="354" fill="#94A3B8" font-family="-apple-system, sans-serif" font-size="11">DualStackEngine.swift</text>
+
+      <!-- Left Card 2 (Selected via Cmd+Tab!) -->
+      <rect x="314" y="412" width="272" height="96" rx="14" fill="#3B82F6" fill-opacity="0.22" stroke="#60A5FA" stroke-width="2"/>
+      <rect x="324" y="422" width="112" height="60" rx="8" fill="#0F172A" stroke="#60A5FA" stroke-opacity="0.45"/>
+      <rect x="334" y="434" width="54" height="6" rx="3" fill="#34D399" fill-opacity="0.8"/>
+      <rect x="334" y="446" width="82" height="5" rx="2.5" fill="#94A3B8" fill-opacity="0.45"/>
+      <rect x="334" y="458" width="68" height="5" rx="2.5" fill="#94A3B8" fill-opacity="0.35"/>
+      <text x="448" y="444" fill="#FFFFFF" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">Terminal</text>
+      <text x="448" y="462" fill="#BFDBFE" font-family="-apple-system, sans-serif" font-size="11">swift test — 12 passed</text>
+      <rect x="448" y="472" width="76" height="18" rx="9" fill="#3B82F6" fill-opacity="0.42"/>
+      <text x="460" y="484" fill="#EFF6FF" font-family="-apple-system, sans-serif" font-size="9.5" font-weight="600">⌘ Tab Next</text>
+
+      <!-- Center HUD Divider -->
+      <line x1="600" y1="274" x2="600" y2="516" stroke="#FFFFFF" stroke-opacity="0.14"/>
+
+      <!-- Right HUD Column Header -->
+      <circle cx="624" cy="284" r="4" fill="#64748B"/>
+      <text x="636" y="288" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, SF Pro Text, sans-serif" font-size="12.5" font-weight="600">Right Stack</text>
+      <rect x="716" y="275" width="22" height="18" rx="9" fill="#FFFFFF" fill-opacity="0.10"/>
+      <text x="723.5" y="288" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="11" font-weight="600">2</text>
+      <text x="860" y="288" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">33%</text>
+
+      <!-- Right Card 1 -->
+      <rect x="614" y="304" width="272" height="96" rx="14" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.12"/>
+      <rect x="624" y="314" width="112" height="60" rx="8" fill="#1E293B" stroke="#FFFFFF" stroke-opacity="0.14"/>
+      <rect x="632" y="322" width="48" height="14" rx="7" fill="#000000" fill-opacity="0.55"/>
+      <text x="640" y="332" fill="#FFFFFF" font-family="-apple-system, sans-serif" font-size="8.5" font-weight="600">VISIBLE</text>
+      <text x="748" y="336" fill="#F8FAFC" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">Safari</text>
+      <text x="748" y="354" fill="#94A3B8" font-family="-apple-system, sans-serif" font-size="11">Apple Design Docs</text>
+
+      <!-- Right Card 2 -->
+      <rect x="614" y="412" width="272" height="96" rx="14" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <rect x="624" y="422" width="112" height="60" rx="8" fill="#312E81" fill-opacity="0.55" stroke="#818CF8" stroke-opacity="0.28"/>
+      <text x="748" y="444" fill="#E2E8F0" font-family="-apple-system, sans-serif" font-size="12.5" font-weight="600">Notes</text>
+      <text x="748" y="462" fill="#94A3B8" font-family="-apple-system, sans-serif" font-size="11">Architecture Specs</text>
+
+      <!-- HUD Footer Keycaps -->
+      <rect x="314" y="534" width="572" height="36" rx="11" fill="#FFFFFF" fill-opacity="0.05"/>
+      <g font-family="ui-monospace, SFMono-Regular, monospace" font-size="10.5">
+        <rect x="326" y="542" width="32" height="20" rx="5" fill="#FFFFFF" fill-opacity="0.12"/>
+        <text x="333" y="556" fill="#E2E8F0">Tab</text>
+        <text x="366" y="556" fill="#94A3B8" font-family="-apple-system, sans-serif">Cycle Stack</text>
+
+        <rect x="444" y="542" width="34" height="20" rx="5" fill="#FFFFFF" fill-opacity="0.12"/>
+        <text x="451" y="556" fill="#E2E8F0">←/→</text>
+        <text x="486" y="556" fill="#94A3B8" font-family="-apple-system, sans-serif">Switch Column</text>
+
+        <rect x="584" y="542" width="22" height="20" rx="5" fill="#FFFFFF" fill-opacity="0.12"/>
+        <text x="591" y="556" fill="#E2E8F0">F</text>
+        <text x="614" y="556" fill="#94A3B8" font-family="-apple-system, sans-serif">Float / Dock</text>
+
+        <rect x="698" y="542" width="24" height="20" rx="5" fill="#FFFFFF" fill-opacity="0.12"/>
+        <text x="706" y="556" fill="#E2E8F0">W</text>
+        <text x="730" y="556" fill="#94A3B8" font-family="-apple-system, sans-serif">Close</text>
+
+        <text x="774" y="556" fill="#64748B" font-family="-apple-system, sans-serif">or Click / Drag</text>
+      </g>
+    </g>
+  </g>
+</svg>
