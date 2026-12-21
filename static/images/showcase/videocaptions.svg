@@ -1,94 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
   <defs>
-    <linearGradient id="bgVD" x1="0" y1="0" x2="1200" y2="620" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#140A1E"/>
-      <stop offset="50%" stop-color="#13102B"/>
-      <stop offset="100%" stop-color="#090C18"/>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#190814"/>
+      <stop offset="55%" stop-color="#0F1024"/>
+      <stop offset="100%" stop-color="#0B1120"/>
     </linearGradient>
-    <radialGradient id="vg1" cx="22%" cy="22%" r="48%">
-      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
+    <radialGradient id="gl" cx="25%" cy="22%" r="60%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="vg2" cx="82%" cy="76%" r="48%">
-      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.30"/>
-      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="vshD" x="-10%" y="-10%" width="125%" height="130%">
-      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000000" flood-opacity="0.58"/>
-    </filter>
+    <linearGradient id="tx" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FDA4AF"/>
+      <stop offset="50%" stop-color="#FB7185"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
   </defs>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#gl)"/>
 
-  <rect x="16" y="16" width="1168" height="588" rx="26" fill="url(#bgVD)" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.5"/>
-  <rect x="16" y="16" width="1168" height="588" rx="26" fill="url(#vg1)"/>
-  <rect x="16" y="16" width="1168" height="588" rx="26" fill="url(#vg2)"/>
+  <rect x="44" y="38" width="248" height="28" rx="14" fill="#F43F5E" fill-opacity="0.16" stroke="#FB7185" stroke-opacity="0.45"/>
+  <text x="168" y="56" text-anchor="middle" fill="#FDA4AF" font-family="-apple-system,sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8">PYTHON · MLX WHISPER · MCP</text>
+  <text x="44" y="114" fill="url(#tx)" font-family="-apple-system,sans-serif" font-size="46" font-weight="800" letter-spacing="-1">VideoCaptions</text>
+  <text x="44" y="144" fill="#CBD5E1" font-family="-apple-system,sans-serif" font-size="17" font-weight="500">Bilibili · YouTube · Local Media Subtitle CLI &amp; MCP Server</text>
 
-  <!-- Left: Terminal CLI -->
-  <g filter="url(#vshD)">
-    <rect x="54" y="56" width="600" height="508" rx="22" fill="#0B0F1B" fill-opacity="0.96" stroke="#F472B6" stroke-opacity="0.36" stroke-width="1.5"/>
-    <rect x="54" y="56" width="600" height="42" rx="22" fill="#FFFFFF" fill-opacity="0.04"/>
-    <circle cx="78" cy="77" r="5.5" fill="#FF5F57"/>
-    <circle cx="96" cy="77" r="5.5" fill="#FEBC2E"/>
-    <circle cx="114" cy="77" r="5.5" fill="#28C840"/>
-    <text x="140" y="81" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, monospace" font-size="12.5" font-weight="600">video-captions — CLI</text>
-    <rect x="518" y="66" width="120" height="22" rx="11" fill="#EC4899" fill-opacity="0.22" stroke="#F472B6" stroke-opacity="0.45"/>
-    <text x="530" y="81" fill="#F9A8D4" font-family="ui-monospace, monospace" font-size="10.5" font-weight="600">mlx-whisper ASR</text>
+  <g transform="translate(44, 174)">
+    <rect width="712" height="280" rx="18" fill="#0B1120" stroke="#334155" stroke-width="1.5"/>
+    <!-- 3-step pipeline boxes -->
+    <rect x="24" y="28" width="202" height="104" rx="12" fill="#1E1B2E" stroke="#F43F5E" stroke-opacity="0.6"/>
+    <text x="125" y="58" text-anchor="middle" fill="#FDA4AF" font-family="-apple-system,sans-serif" font-size="14" font-weight="700">1. Multi-Source Input</text>
+    <text x="125" y="84" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace,monospace" font-size="12">Bilibili · YouTube</text>
+    <text x="125" y="106" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11.5">Local MP4 / MP3 / M4A</text>
 
-    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
-      <text x="78" y="132" fill="#34D399">$</text><text x="94" y="132" fill="#F8FAFC"> video-captions --format srt https://www.bilibili.com/video/BV16YC3BrEDz</text>
-      <text x="78" y="164" fill="#64748B">[1/4] Platform detected: Bilibili (auto-cookie: Arc)</text>
-      <text x="78" y="186" fill="#64748B">[2/4] Fetching API subtitle track → zh-CN (189 segments)</text>
-      <text x="78" y="208" fill="#64748B">[3/4] Fallback ready: Apple Silicon mlx-whisper (large)</text>
-      <text x="78" y="230" fill="#34D399">[4/4] OpenCC Traditional → Simplified complete (0.62s)</text>
+    <text x="240" y="86" fill="#FB7185" font-family="sans-serif" font-size="22" font-weight="700">→</text>
 
-      <rect x="78" y="252" width="552" height="214" rx="14" fill="#131A2D" stroke="#FFFFFF" stroke-opacity="0.08"/>
-      <text x="98" y="282" fill="#F472B6">1</text>
-      <text x="98" y="302" fill="#94A3B8">00:00:00,400 --&gt; 00:00:03,820</text>
-      <text x="98" y="324" fill="#F8FAFC">欢迎来到本期视频，今天我们来拆解本地语音识别管线。</text>
-      <text x="98" y="356" fill="#F472B6">2</text>
-      <text x="98" y="376" fill="#94A3B8">00:00:03,950 --&gt; 00:00:07,610</text>
-      <text x="98" y="398" fill="#F8FAFC">有官方字幕时毫秒级直取，无字幕时无缝切换 Apple Silicon ASR。</text>
-      <text x="98" y="430" fill="#F472B6">3</text>
-      <text x="98" y="450" fill="#94A3B8">00:00:07,740 --&gt; 00:00:11,200  ·  format: text | srt | json</text>
-    </g>
+    <rect x="262" y="28" width="206" height="104" rx="12" fill="#1E1B4B" stroke="#8B5CF6" stroke-opacity="0.7"/>
+    <text x="365" y="58" text-anchor="middle" fill="#C4B5FD" font-family="-apple-system,sans-serif" font-size="14" font-weight="700">2. API + MLX Whisper</text>
+    <text x="365" y="84" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace,monospace" font-size="12">Native Subtitles First</text>
+    <text x="365" y="106" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11.5">Apple Silicon ASR Fallback</text>
 
-    <!-- Bottom Platform Badges -->
-    <rect x="78" y="488" width="114" height="32" rx="10" fill="#EC4899" fill-opacity="0.18" stroke="#F472B6" stroke-opacity="0.4"/>
-    <text x="98" y="508" fill="#FBCFE8" font-family="-apple-system, sans-serif" font-size="12" font-weight="600">Bilibili API</text>
-    <rect x="204" y="488" width="118" height="32" rx="10" fill="#EF4444" fill-opacity="0.18" stroke="#F87171" stroke-opacity="0.4"/>
-    <text x="223" y="508" fill="#FECACA" font-family="-apple-system, sans-serif" font-size="12" font-weight="600">YouTube API</text>
-    <rect x="334" y="488" width="136" height="32" rx="10" fill="#8B5CF6" fill-opacity="0.18" stroke="#A78BFA" stroke-opacity="0.4"/>
-    <text x="352" y="508" fill="#DDD6FE" font-family="-apple-system, sans-serif" font-size="12" font-weight="600">Local MP4/MP3</text>
-    <rect x="482" y="488" width="148" height="32" rx="10" fill="#10B981" fill-opacity="0.16" stroke="#34D399" stroke-opacity="0.4"/>
-    <text x="500" y="508" fill="#A7F3D0" font-family="-apple-system, sans-serif" font-size="12" font-weight="600">OpenCC 繁→简</text>
-  </g>
+    <text x="482" y="86" fill="#A78BFA" font-family="sans-serif" font-size="22" font-weight="700">→</text>
 
-  <!-- Right: MCP Server Card -->
-  <g filter="url(#vshD)">
-    <rect x="684" y="56" width="462" height="508" rx="22" fill="#0F1426" fill-opacity="0.94" stroke="#818CF8" stroke-opacity="0.42" stroke-width="1.5"/>
-    <text x="714" y="96" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">NATIVE MCP SERVER · UVX READY</text>
-    <text x="714" y="126" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, SF Pro Display, sans-serif" font-size="21" font-weight="700">Claude Desktop &amp; AI Agents</text>
-    <text x="714" y="150" fill="#94A3B8" font-family="-apple-system, sans-serif" font-size="13">Drop one JSON snippet to give any MCP host video transcription.</text>
+    <rect x="504" y="28" width="184" height="104" rx="12" fill="#0F2922" stroke="#10B981" stroke-opacity="0.65"/>
+    <text x="596" y="58" text-anchor="middle" fill="#6EE7B7" font-family="-apple-system,sans-serif" font-size="14" font-weight="700">3. Clean Output</text>
+    <text x="596" y="84" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace,monospace" font-size="12">TEXT · SRT · JSON</text>
+    <text x="596" y="106" text-anchor="middle" fill="#94A3B8" font-family="ui-monospace,monospace" font-size="11.5">OpenCC 繁简统一</text>
 
-    <!-- Tool 1 -->
-    <rect x="714" y="174" width="402" height="106" rx="14" fill="#1E1B4B" fill-opacity="0.48" stroke="#818CF8" stroke-opacity="0.38"/>
-    <text x="734" y="202" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="13" font-weight="700">download_captions</text>
-    <text x="734" y="226" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="11">url · format · model_size · browser</text>
-    <text x="734" y="252" fill="#94A3B8" font-family="-apple-system, sans-serif" font-size="12">Auto-detects Bilibili, YouTube &amp; local paths with ASR fallback.</text>
-
-    <!-- Tool 2 -->
-    <rect x="714" y="294" width="402" height="96" rx="14" fill="#1E293B" fill-opacity="0.60" stroke="#F472B6" stroke-opacity="0.34"/>
-    <text x="734" y="322" fill="#F9A8D4" font-family="ui-monospace, monospace" font-size="13" font-weight="700">transcribe_local_file</text>
-    <text x="734" y="346" fill="#CBD5E1" font-family="ui-monospace, monospace" font-size="11">file_path · format · model_size</text>
-    <text x="734" y="370" fill="#94A3B8" font-family="-apple-system, sans-serif" font-size="12">Direct ffmpeg audio extraction + Apple Silicon mlx-whisper.</text>
-
-    <!-- JSON Return Box -->
-    <rect x="714" y="408" width="402" height="128" rx="14" fill="#090D18" stroke="#FFFFFF" stroke-opacity="0.10"/>
-    <g font-family="ui-monospace, SFMono-Regular, monospace" font-size="11.5">
-      <text x="734" y="434" fill="#64748B">// MCP structured response</text>
-      <text x="734" y="456" fill="#7DD3FC">"source"</text><text x="794" y="456" fill="#94A3B8">: </text><text x="808" y="456" fill="#34D399">"bilibili_api"</text><text x="908" y="456" fill="#94A3B8">,</text>
-      <text x="734" y="478" fill="#7DD3FC">"subtitle_count"</text><text x="846" y="478" fill="#94A3B8">: </text><text x="860" y="478" fill="#FBBF24">189</text><text x="886" y="478" fill="#94A3B8">,</text>
-      <text x="734" y="500" fill="#7DD3FC">"format"</text><text x="794" y="500" fill="#94A3B8">: </text><text x="808" y="500" fill="#34D399">"srt"</text><text x="846" y="500" fill="#94A3B8">, </text><text x="860" y="500" fill="#7DD3FC">"content"</text><text x="926" y="500" fill="#94A3B8">: "..."</text>
-      <text x="734" y="522" fill="#A78BFA">uvx video-captions-mcp</text>
-    </g>
+    <!-- CLI + MCP preview strip -->
+    <rect x="24" y="156" width="664" height="98" rx="12" fill="#060911" stroke="#1E293B"/>
+    <text x="44" y="188" fill="#FB7185" font-family="ui-monospace,monospace" font-size="13.5" font-weight="700">$</text>
+    <text x="64" y="188" fill="#F8FAFC" font-family="ui-monospace,monospace" font-size="13.5">video-captions --format srt --model large https://www.bilibili.com/video/BV...</text>
+    <text x="44" y="216" fill="#A78BFA" font-family="ui-monospace,monospace" font-size="12.5">MCP Tool: get_video_captions(url, format="json") → Ready for Claude &amp; Codex</text>
+    <text x="44" y="238" fill="#34D399" font-family="ui-monospace,monospace" font-size="12">✓ 00:00:01,200 --&gt; 00:00:04,800  本地 Apple Silicon GPU 加速字幕提取完成</text>
   </g>
 </svg>

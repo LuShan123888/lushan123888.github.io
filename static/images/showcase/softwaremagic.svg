@@ -1,60 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
   <defs>
-    <linearGradient id="bgSM" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#041E1D"/>
-      <stop offset="50%" stop-color="#0B1220"/>
+      <stop offset="55%" stop-color="#0B1220"/>
       <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
-    <radialGradient id="glSM" cx="25%" cy="25%" r="55%">
-      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.25"/>
+    <radialGradient id="gl" cx="25%" cy="22%" r="60%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.28"/>
       <stop offset="100%" stop-color="#14B8A6" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="tSM" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="tx" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#5EEAD4"/>
       <stop offset="55%" stop-color="#38BDF8"/>
       <stop offset="100%" stop-color="#A78BFA"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="400" rx="24" fill="url(#bgSM)"/>
-  <rect width="1200" height="400" rx="24" fill="url(#glSM)"/>
-  <rect x="1" y="1" width="1198" height="398" rx="23" fill="none" stroke="#1E293B"/>
+  <rect width="800" height="500" fill="url(#bg)"/>
+  <rect width="800" height="500" fill="url(#gl)"/>
 
-  <g transform="translate(56, 62)">
-    <rect width="236" height="30" rx="15" fill="#14B8A6" fill-opacity="0.16" stroke="#2DD4BF" stroke-opacity="0.45"/>
-    <text x="118" y="20" text-anchor="middle" fill="#5EEAD4" font-family="-apple-system,sans-serif" font-size="12" font-weight="700" letter-spacing="0.8">HEXO · FLUID · 800+ TECH NOTES</text>
-    <text x="0" y="92" fill="url(#tSM)" font-family="-apple-system,sans-serif" font-size="56" font-weight="800" letter-spacing="-1">SoftwareMagic</text>
-    <text x="0" y="132" fill="#E2E8F0" font-family="-apple-system,sans-serif" font-size="21" font-weight="500">Personal Computer Science &amp; Engineering Knowledge Base</text>
-    <text x="0" y="164" fill="#94A3B8" font-family="-apple-system,sans-serif" font-size="15">813 curated Markdown notes spanning Backend, Languages, Algorithms, OS,</text>
-    <text x="0" y="188" fill="#94A3B8" font-family="-apple-system,sans-serif" font-size="15">DevOps, Networking &amp; Hardware — auto-categorized and full-text searchable.</text>
-    <g transform="translate(0, 224)">
-      <rect width="340" height="44" rx="12" fill="#0F172A" stroke="#2DD4BF" stroke-opacity="0.4"/>
-      <text x="170" y="27" text-anchor="middle" fill="#5EEAD4" font-family="ui-monospace,monospace" font-size="14" font-weight="600">https://softwaremagic.lushan.tech</text>
-    </g>
-  </g>
+  <rect x="44" y="38" width="248" height="28" rx="14" fill="#14B8A6" fill-opacity="0.16" stroke="#2DD4BF" stroke-opacity="0.48"/>
+  <text x="168" y="56" text-anchor="middle" fill="#5EEAD4" font-family="-apple-system,sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.8">HEXO · FLUID · 813 TECH NOTES</text>
+  <text x="44" y="114" fill="url(#tx)" font-family="-apple-system,sans-serif" font-size="46" font-weight="800" letter-spacing="-1">SoftwareMagic</text>
+  <text x="44" y="144" fill="#CBD5E1" font-family="-apple-system,sans-serif" font-size="17" font-weight="500">Personal Computer Science &amp; Engineering Knowledge Base</text>
 
-  <g transform="translate(650, 50)">
-    <rect width="494" height="300" rx="18" fill="#0F172A" fill-opacity="0.9" stroke="#334155"/>
-    <text x="24" y="34" fill="#5EEAD4" font-family="ui-monospace,monospace" font-size="13" font-weight="700">KNOWLEDGE BASE TAXONOMY</text>
-    <line x1="24" y1="48" x2="470" y2="48" stroke="#1E293B"/>
+  <g transform="translate(44, 174)">
+    <rect width="712" height="280" rx="18" fill="#0B1120" stroke="#334155" stroke-width="1.5"/>
 
-    <rect x="24" y="66" width="212" height="54" rx="10" fill="#134E4A" fill-opacity="0.45" stroke="#14B8A6" stroke-opacity="0.4"/>
-    <text x="40" y="89" fill="#F0FDFA" font-family="-apple-system,sans-serif" font-size="13.5" font-weight="700">Languages</text>
-    <text x="40" y="109" fill="#5EEAD4" font-family="ui-monospace,monospace" font-size="11.5">375 notes · Java/Go/JS/CSS</text>
+    <rect x="24" y="24" width="322" height="72" rx="12" fill="#134E4A" fill-opacity="0.48" stroke="#14B8A6" stroke-opacity="0.45"/>
+    <text x="44" y="52" fill="#F0FDFA" font-family="-apple-system,sans-serif" font-size="15" font-weight="700">Languages · 375 篇</text>
+    <text x="44" y="76" fill="#5EEAD4" font-family="ui-monospace,monospace" font-size="12">Java · Spring · Go · JS · CSS · PHP</text>
 
-    <rect x="256" y="66" width="214" height="54" rx="10" fill="#1E3A5F" fill-opacity="0.45" stroke="#38BDF8" stroke-opacity="0.4"/>
-    <text x="272" y="89" fill="#F0F9FF" font-family="-apple-system,sans-serif" font-size="13.5" font-weight="700">Backend &amp; DB</text>
-    <text x="272" y="109" fill="#7DD3FC" font-family="ui-monospace,monospace" font-size="11.5">157 notes · MySQL/Redis/MQ</text>
+    <rect x="366" y="24" width="322" height="72" rx="12" fill="#1E3A5F" fill-opacity="0.48" stroke="#38BDF8" stroke-opacity="0.45"/>
+    <text x="386" y="52" fill="#F0F9FF" font-family="-apple-system,sans-serif" font-size="15" font-weight="700">Backend &amp; DB · 157 篇</text>
+    <text x="386" y="76" fill="#7DD3FC" font-family="ui-monospace,monospace" font-size="12">MySQL · Redis · Mongo · Nginx · MQ</text>
 
-    <rect x="24" y="136" width="212" height="54" rx="10" fill="#312E81" fill-opacity="0.45" stroke="#818CF8" stroke-opacity="0.4"/>
-    <text x="40" y="159" fill="#EEF2FF" font-family="-apple-system,sans-serif" font-size="13.5" font-weight="700">DevOps &amp; Tools</text>
-    <text x="40" y="179" fill="#A5B4FC" font-family="ui-monospace,monospace" font-size="11.5">113 notes · Git/Docker/K8s</text>
+    <rect x="24" y="112" width="322" height="72" rx="12" fill="#312E81" fill-opacity="0.48" stroke="#818CF8" stroke-opacity="0.45"/>
+    <text x="44" y="140" fill="#EEF2FF" font-family="-apple-system,sans-serif" font-size="15" font-weight="700">DevOps &amp; Tools · 113 篇</text>
+    <text x="44" y="164" fill="#A5B4FC" font-family="ui-monospace,monospace" font-size="12">Git · Docker · K8s · Linux · Clash</text>
 
-    <rect x="256" y="136" width="214" height="54" rx="10" fill="#1E293B" stroke="#475569"/>
-    <text x="272" y="159" fill="#F8FAFC" font-family="-apple-system,sans-serif" font-size="13.5" font-weight="700">Algo · OS · Patterns</text>
-    <text x="272" y="179" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="11.5">95 notes · CS Fundamentals</text>
+    <rect x="366" y="112" width="322" height="72" rx="12" fill="#1E293B" stroke="#475569"/>
+    <text x="386" y="140" fill="#F8FAFC" font-family="-apple-system,sans-serif" font-size="15" font-weight="700">CS &amp; Web &amp; Net · 168 篇</text>
+    <text x="386" y="164" fill="#CBD5E1" font-family="ui-monospace,monospace" font-size="12">Algo · OS · Patterns · HTTP · Hardware</text>
 
-    <rect x="24" y="206" width="446" height="68" rx="12" fill="#0B1120" stroke="#1E293B"/>
-    <text x="42" y="233" fill="#E2E8F0" font-family="ui-monospace,monospace" font-size="12.5">Frontend (42) · Network (20) · Hardware (11)</text>
-    <text x="42" y="256" fill="#2DD4BF" font-family="ui-monospace,monospace" font-size="12">Obsidian Vault → front_matter.sh → Hexo Fluid → GitHub Pages</text>
+    <rect x="24" y="202" width="664" height="54" rx="12" fill="#0F172A" stroke="#1E293B"/>
+    <text x="356" y="234" text-anchor="middle" fill="#2DD4BF" font-family="ui-monospace,monospace" font-size="13">Obsidian Vault → Hexo Auto-Category + Full-Text Search → softwaremagic.lushan.tech</text>
   </g>
 </svg>
