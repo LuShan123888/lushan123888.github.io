@@ -68,15 +68,6 @@ const tab = {
           link: "https://lushan.tech/",
           github: "https://github.com/LuShan123888/lushan123888.github.io",
         },
-        {
-          title: "Resume",
-          describe: "基于 Vue 构建的在线个人简历站点",
-          img: "/static/images/resume.jpg",
-          contain: true,
-          bg: "#F8FAFC",
-          link: "https://resume.lushan.tech",
-          github: null,
-        },
       ],
     },
     {
